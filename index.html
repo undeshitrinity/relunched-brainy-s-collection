@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brainy's collection | Men's Fashion</title>
+    <meta name="description" content="Premium men's fashion – shirts, pants, shoes, and accessories.">
+    <meta name="keywords" content="men's fashion Nigeria, shirts, polo shirts, t-shirts, chinos, cargo pants, joggers, tracksuits, fitted trousers, sneakers, leather shoes, loafers, shorts, women's tops, blouses, ladies jeans, office pants, wristwatches, sunglasses, handbags, jewelry, belts, caps, Calabar, Lagos, Abuja, African fashion styles, affordable clothing, fast delivery">
+    <link rel="canonical" href="https://brainyscollection.shop/">
+    <link rel="icon" href="logo.jpg">
+    <meta property="og:title" content="Brainy's collection | Men's Fashion">
+    <meta property="og:description" content="Premium men's fashion – shirts, pants, shoes, and accessories.">
+    <meta property="og:url" content="https://brainyscollection.shop/">
+    <meta property="og:image" content="https://brainyscollection.shop/fashion-shop-hero.jpg">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"ClothingStore","name":"Brainy's Collection","url":"https://brainyscollection.shop/","image":"https://brainyscollection.shop/fashion-shop-hero.jpg","logo":"https://brainyscollection.shop/logo.jpg","description":"Shop trendy shirts, trousers, shoes, and accessories at Brainy's Collection. Affordable fashion, fast delivery.","telephone":"+2349012865874","address":{"@type":"PostalAddress","addressLocality":"Calabar","addressCountry":"NG"},"sameAs":["https://www.instagram.com/brainyscollection","https://www.facebook.com/brainyscollection","https://twitter.com/brainyscollection"]}
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config={theme:{extend:{colors:{brand:{50:'#fff7ed',100:'#ffedd5',400:'#f56709',500:'#e9640b',600:'#d4af37',700:'#c75008'},charcoal:'#1a1a1a',softbg:'#f9f9f9'},fontFamily:{sans:['Poppins','sans-serif']}}}};
+    </script>
+</head>
+<body id="top" class="bg-softbg text-charcoal flex flex-col min-h-screen font-sans">
+    <div class="bg-charcoal text-white text-[11px] sm:text-sm py-2 px-4 text-center font-medium flex flex-col sm:flex-row justify-between items-center gap-1">
+        <span><i class="fa-solid fa-truck-fast text-brand-500 mr-2"></i> Nationwide delivery across Nigeria</span>
+        <span>Welcome to Brainy's collection</span>
+        <a href="https://wa.me/2349012865874" target="_blank" class="flex items-center text-brand-500 hover:text-white transition"><i class="fa-brands fa-whatsapp mr-1"></i> WhatsApp: +234 901 286 5874</a>
+    </div>
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap items-center justify-between py-3 gap-3">
+            <div class="flex items-center gap-3 cursor-pointer" onclick="scrollToTopAndReset()">
+                <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-brand-500 text-white flex items-center justify-center text-xl font-black shadow">B</div>
+                <div><span class="text-lg sm:text-2xl font-black tracking-tight block leading-none">Brainy's collection</span><span class="text-[9px] sm:text-xs font-semibold uppercase tracking-widest text-brand-500 block mt-1">Men's Fashion</span></div>
+            </div>
+            <div class="flex items-center gap-2 sm:gap-3 order-2 lg:order-3">
+                <a href="#catalog" class="bg-brand-500 hover:bg-charcoal text-white font-bold px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-full text-xs sm:text-sm transition shadow">Shop Now</a>
+                <button onclick="toggleCartDrawer()" class="relative bg-brand-50 hover:bg-brand-100 text-brand-600 p-2.5 sm:p-3 rounded-full transition"><i class="fa-solid fa-bag-shopping text-lg sm:text-xl"></i><span id="cartBadge" class="absolute -top-1 -right-1 bg-brand-500 text-white text-xs font-extrabold w-5 h-5 rounded-full flex items-center justify-center border-2 border-white shadow">0</span></button>
+            </div>
+            <div class="w-full lg:flex-1 lg:max-w-md lg:mx-8 relative order-3 lg:order-2">
+                <input type="text" id="searchInput" oninput="handleSearch()" placeholder="Search shirts, shoes, trousers..." class="w-full bg-gray-50 border border-gray-200 rounded-full py-2 pl-10 pr-4 text-xs sm:text-sm focus:outline-none focus:border-brand-500">
+                <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-2.5 text-gray-400 text-xs"></i>
+            </div>
+        </div>
+    </header>
+    <section class="relative bg-cover bg-center bg-no-repeat py-16 lg:py-32 text-white" style="background-image:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.68)),url('fashion-shop-hero.jpg')" aria-label="Men's fashion collection">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6 relative z-10">
+            <span class="inline-block bg-brand-500/30 border border-brand-500/50 text-orange-200 px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider">Men's fashion · Calabar, Nigeria</span>
+            <h1 class="text-3xl sm:text-6xl font-black tracking-tight leading-tight">Elevate Your Style</h1>
+            <p class="text-gray-200 text-sm sm:text-lg max-w-2xl mx-auto">Discover premium men's fashion – crafted for confidence and comfort.</p>
+            <div class="flex flex-wrap items-center justify-center gap-3">
+                <a href="#catalog" class="inline-block bg-brand-500 hover:bg-charcoal text-white font-bold px-8 py-4 rounded-2xl shadow-xl transition">Shop New Arrivals <i class="fa-solid fa-arrow-right ml-2"></i></a>
+            </div>
+        </div>
+    </section>
+    <section id="catalog" class="py-12 sm:py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex-1 w-full">
+        <div class="text-center mb-6"><h2 id="catalogTitle" class="text-2xl sm:text-4xl font-extrabold">Men's Fashion</h2><p class="text-sm text-gray-500 mt-2">Shop quality shirts, trousers, shoes, tracksuits and accessories at affordable prices.</p><span class="block w-16 h-1 bg-brand-400 mx-auto mt-4"></span></div>
+        <div id="categoryBar" class="flex items-center gap-2 overflow-x-auto pb-4 mb-8 no-scrollbar scroll-smooth"></div>
+        <div id="productsGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6"></div>
+    </section>
+    <footer class="bg-charcoal text-white pt-12 pb-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+            <div><h3 class="text-sm font-extrabold uppercase tracking-wider text-brand-500 mb-4 border-b border-gray-800 pb-2">Browse Categories</h3><div id="footerCategoryBar" class="flex flex-wrap gap-2"></div></div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center border-t border-gray-800 pt-8">
+                <div><div class="flex items-center gap-3 mb-2"><div class="w-8 h-8 rounded-lg bg-brand-500 flex items-center justify-center font-black">B</div><span class="text-lg font-black">Brainy's collection</span></div><p class="text-xs text-gray-400">Premium men's fashion delivered to your door. Style. Comfort. Confidence.</p><p class="text-xs text-gray-400 mt-2">Calabar, Nigeria</p></div>
+                <div class="flex md:justify-center"><a href="https://wa.me/2349012865874" target="_blank" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 rounded-full px-5 py-3 text-sm font-bold"><i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp: +234 901 286 5874</a></div>
+                <div class="md:text-right space-x-3"><a href="https://www.instagram.com/brainyscollection" aria-label="Instagram" class="text-gray-300 hover:text-brand-400"><i class="fa-brands fa-instagram"></i> Instagram</a><a href="https://twitter.com/brainyscollection" aria-label="Twitter" class="text-gray-300 hover:text-brand-400"><i class="fa-brands fa-x-twitter"></i> X</a><a href="https://www.facebook.com/brainyscollection" aria-label="Facebook" class="text-gray-300 hover:text-brand-400"><i class="fa-brands fa-facebook"></i> Facebook</a><a href="/admin" class="inline-flex items-center gap-1 text-brand-500 hover:text-white font-bold text-xs bg-white/5 px-3.5 py-2 rounded-lg"><i class="fa-solid fa-lock text-[10px]"></i> Admin</a></div>
+            </div>
+            <div class="border-t border-gray-800/60 pt-6 text-center text-xs text-gray-500"><p>&copy; 2026 Brainy's Collection. All rights reserved. Calabar, Nigeria · +234 901 286 5874</p></div>
+        </div>
+    </footer>
+    <div id="cartOverlay" class="fixed inset-0 bg-black/60 z-50 opacity-0 pointer-events-none transition-opacity duration-300" onclick="toggleCartDrawer()"></div>
+    <div id="cartDrawer" class="fixed top-0 right-0 h-full w-full sm:max-w-md bg-white z-50 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="p-4 bg-charcoal text-white flex items-center justify-between"><h3 class="font-bold text-lg">Your Cart (<span id="drawerItemCount">0</span>)</h3><button onclick="toggleCartDrawer()" class="text-gray-400 hover:text-white text-xl p-2"><i class="fa-solid fa-xmark"></i></button></div>
+        <div id="cartItemsContainer" class="flex-1 overflow-y-auto p-4 space-y-3"></div>
+        <div class="p-4 border-t bg-gray-50 space-y-3"><div class="flex justify-between font-black text-lg"><span>Total:</span><span id="cartTotal" class="text-brand-600">&#8358;0.00</span></div><button onclick="openCheckoutModal()" class="w-full bg-brand-500 hover:bg-brand-600 text-white font-bold py-3.5 rounded-xl">Proceed to Checkout <i class="fa-solid fa-arrow-right ml-1"></i></button></div>
+    </div>
+    <div id="checkoutModal" class="fixed inset-0 bg-black/70 z-50 flex items-center justify-center p-4 overflow-y-auto hidden"><div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl space-y-5 my-8">
+        <div class="flex justify-between items-center border-b pb-4"><h3 class="text-xl font-extrabold">Complete Your Checkout</h3><button onclick="closeCheckoutModal()" class="text-gray-400 text-xl"><i class="fa-solid fa-xmark"></i></button></div>
+        <div class="bg-orange-50 border border-brand-500/30 rounded-2xl p-4 space-y-2"><h4 class="font-extrabold text-sm text-brand-700"><i class="fa-solid fa-credit-card mr-2"></i>Payment &amp; Order Support</h4><p class="text-xs text-gray-700">Payment instructions will be confirmed with you during order processing.</p><a class="text-xs font-bold text-brand-600 underline" href="https://wa.me/2349012865874" target="_blank">Questions? Chat on WhatsApp: +234 901 286 5874</a></div>
+        <form id="checkoutForm" onsubmit="submitOrder(event)" class="space-y-3"><h4 class="font-bold text-xs uppercase tracking-wider text-gray-500">Delivery Information</h4>
+            <div><label class="text-[11px] font-bold text-gray-600">Full Name *</label><input type="text" id="delName" required class="w-full text-xs p-3 border rounded-xl"></div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3"><div><label class="text-[11px] font-bold text-gray-600">Phone Number *</label><input type="tel" id="delPhone" required placeholder="09012865874" class="w-full text-xs p-3 border rounded-xl"></div><div><label class="text-[11px] font-bold text-gray-600">WhatsApp Number</label><input type="tel" id="delWhatsapp" placeholder="Optional" class="w-full text-xs p-3 border rounded-xl"></div></div>
+            <div><label class="text-[11px] font-bold text-gray-600">Delivery Address *</label><input type="text" id="delAddress" required class="w-full text-xs p-3 border rounded-xl"></div>
+            <div class="grid grid-cols-2 gap-3"><div><label class="text-[11px] font-bold text-gray-600">City *</label><input type="text" id="delCity" required placeholder="Calabar" class="w-full text-xs p-3 border rounded-xl"></div><div><label class="text-[11px] font-bold text-gray-600">State *</label><input type="text" id="delState" required placeholder="Cross River" class="w-full text-xs p-3 border rounded-xl"></div></div>
+            <div><label class="text-[11px] font-bold text-gray-600">Additional Delivery Instructions</label><textarea id="delNotes" class="w-full text-xs p-3 border rounded-xl h-16"></textarea></div>
+            <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold py-3.5 rounded-xl"><i class="fa-brands fa-whatsapp mr-2"></i>Place Order &amp; Continue on WhatsApp</button>
+        </form>
+    </div></div>
+    <div id="receiptModal" class="fixed inset-0 bg-black/80 z-50 flex items-center justify-center p-4 hidden"><div class="bg-white rounded-3xl max-w-md w-full p-8 text-center space-y-5"><div class="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center text-3xl mx-auto"><i class="fa-solid fa-check"></i></div><h3 class="text-2xl font-black">Order Placed Successfully!</h3><p class="text-xs text-gray-500">Order ID: <strong id="successOrderId" class="text-brand-600"></strong></p><p class="text-xs text-gray-600 bg-gray-50 p-3 rounded-xl">Send your order confirmation to WhatsApp. Attach your payment receipt if applicable.</p><a id="whatsappReceiptBtn" href="#" target="_blank" class="block bg-emerald-600 hover:bg-emerald-700 text-white font-black py-4 rounded-xl"><i class="fa-brands fa-whatsapp mr-2"></i>Continue on WhatsApp</a><button onclick="closeReceiptModal()" class="text-xs text-gray-400 font-bold">Return to Store</button></div></div>
+    <script>
+        let CATALOG=[];
+        const CATEGORIES=[{id:'all',name:'All Fashion',icon:'fa-layer-group'},{id:'tracksuits',name:'Tracksuits',icon:'fa-shirt'},{id:'footwear',name:'Shoes',icon:'fa-shoe-prints'},{id:'trousers',name:'Trousers',icon:'fa-person'},{id:'tops',name:'Tops & Shirts',icon:'fa-shirt'},{id:'shorts',name:'Shorts',icon:'fa-person-walking'},{id:'accessories',name:'Accessories',icon:'fa-glasses'}];
+        let activeCategory='all',searchQuery='',cart=[];
+        window.addEventListener('DOMContentLoaded',fetchCatalog);
+        async function fetchCatalog(){try{const r=await fetch('/api/products'),d=await r.json();if(d.success)CATALOG=d.data||[];}catch(e){console.error('Catalog unavailable',e);}renderCategoryBars();renderProducts();updateCartUI();}
+        function renderCategoryBars(){document.getElementById('categoryBar').innerHTML=CATEGORIES.map(c=>`<button onclick="filterByCategory('${c.id}')" class="px-4 py-2.5 rounded-full text-xs font-bold whitespace-nowrap border ${activeCategory===c.id?'bg-brand-500 text-white border-brand-500':'bg-white text-gray-700 border-gray-200'}"><i class="fa-solid ${c.icon} mr-2"></i>${c.name}</button>`).join('');document.getElementById('footerCategoryBar').innerHTML=CATEGORIES.map(c=>`<button onclick="filterByCategory('${c.id}');document.getElementById('catalog').scrollIntoView({behavior:'smooth'})" class="px-3 py-2 rounded-xl text-xs font-bold border border-gray-700 text-gray-300">${c.name}</button>`).join('');}
+        function filterByCategory(id){activeCategory=id;renderCategoryBars();renderProducts();}
+        function scrollToTopAndReset(){window.scrollTo({top:0,behavior:'smooth'});filterByCategory('all');}
+        function handleSearch(){searchQuery=document.getElementById('searchInput').value.toLowerCase().trim();renderProducts();}
+        function renderProducts(){const grid=document.getElementById('productsGrid'),c=CATEGORIES.find(x=>x.id===activeCategory);document.getElementById('catalogTitle').innerText=c?c.name:"Men's Fashion";const list=CATALOG.filter(p=>(activeCategory==='all'||p.category===activeCategory)&&p.name.toLowerCase().includes(searchQuery));if(!list.length){grid.innerHTML='<div class="col-span-full text-center py-12 text-gray-400">No items found. Contact us on WhatsApp for availability.</div>';return;}grid.innerHTML=list.map(p=>`<article class="bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl overflow-hidden flex flex-col"><div class="h-40 bg-orange-50 overflow-hidden"><img src="${p.img||(p.images&&p.images[0])||'https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=80'}" alt="${p.name}" class="w-full h-full object-cover"></div><div class="p-4 flex-1 flex flex-col justify-between"><div><h3 class="font-bold text-gray-800 text-xs sm:text-sm">${p.name}</h3><span class="text-[10px] text-gray-400 mt-1 block">Available: ${p.stock} units</span></div><div class="mt-3 pt-2 border-t flex items-center justify-between"><span class="font-black text-brand-600">₦${Number(p.price).toLocaleString()}</span><button onclick="addToCart('${p.id}')" class="bg-brand-50 hover:bg-brand-500 text-brand-600 hover:text-white p-2 rounded-xl"><i class="fa-solid fa-cart-plus"></i></button></div></div></article>`).join('');}
+        function addToCart(id){const p=CATALOG.find(x=>x.id===id);if(!p||p.stock<=0)return alert('This item is unavailable.');const x=cart.find(y=>y.id===id);if(x){if(x.qty>=p.stock)return alert(`Only ${p.stock} units available.`);x.qty++;}else cart.push({...p,qty:1});updateCartUI();toggleCartDrawer(true);}
+        function updateQuantity(id,d){const p=CATALOG.find(x=>x.id===id),x=cart.find(y=>y.id===id);if(!x)return;if(d>0&&p&&x.qty>=p.stock)return alert(`Only ${p.stock} units available.`);x.qty+=d;if(x.qty<1)cart=cart.filter(y=>y.id!==id);updateCartUI();}
+        function updateCartUI(){const qty=cart.reduce((a,x)=>a+x.qty,0),sum=cart.reduce((a,x)=>a+x.qty*x.price,0);document.getElementById('cartBadge').innerText=qty;document.getElementById('drawerItemCount').innerText=qty;document.getElementById('cartTotal').innerText='₦'+sum.toLocaleString();document.getElementById('cartItemsContainer').innerHTML=cart.length?cart.map(x=>`<div class="p-3 bg-gray-50 rounded-xl flex justify-between items-center"><div><b class="text-xs">${x.name}</b><div class="text-brand-600 font-bold">₦${(x.price*x.qty).toLocaleString()}</div></div><div class="flex gap-2"><button onclick="updateQuantity('${x.id}',-1)">−</button>${x.qty}<button onclick="updateQuantity('${x.id}',1)">+</button></div></div>`).join(''):'<p class="text-center text-gray-400 py-12">Your cart is empty</p>';}
+        function toggleCartDrawer(force=false){const d=document.getElementById('cartDrawer'),o=document.getElementById('cartOverlay');if(force||d.classList.contains('translate-x-full')){d.classList.remove('translate-x-full');o.classList.remove('opacity-0','pointer-events-none');}else{d.classList.add('translate-x-full');o.classList.add('opacity-0','pointer-events-none');}}
+        function openCheckoutModal(){if(!cart.length)return alert('Your cart is empty.');toggleCartDrawer();document.getElementById('checkoutModal').classList.remove('hidden');}
+        function closeCheckoutModal(){document.getElementById('checkoutModal').classList.add('hidden');}
+        async function submitOrder(e){e.preventDefault();const v=id=>document.getElementById(id).value.trim(),customerName=v('delName'),phone=v('delPhone'),whatsapp=v('delWhatsapp'),address=v('delAddress'),city=v('delCity'),state=v('delState'),notes=v('delNotes'),totalAmount=cart.reduce((a,x)=>a+x.price*x.qty,0);try{const r=await fetch('/api/orders',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({customerName,phone,whatsapp,address,city,state,notes,items:cart,totalAmount})}),d=await r.json();if(!d.success)throw Error(d.message||'Checkout failed.');closeCheckoutModal();document.getElementById('successOrderId').innerText=d.orderId;document.getElementById('whatsappReceiptBtn').href=d.whatsappUrl;document.getElementById('receiptModal').classList.remove('hidden');cart=[];updateCartUI();fetchCatalog();}catch(err){alert(err.message||'Unable to process your order.');}}
+        function closeReceiptModal(){document.getElementById('receiptModal').classList.add('hidden');}
+    </script>
+</body>
+</html>
+
+
+
+

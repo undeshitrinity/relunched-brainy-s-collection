@@ -1,0 +1,169 @@
+{
+  "products": [
+    {
+      "id": "fur1",
+      "name": "Modern Accent Armchair",
+      "category": "furniture",
+      "price": 185000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "lit1",
+      "name": "Pendant Ceiling Light",
+      "category": "lighting",
+      "price": 68000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "cur1",
+      "name": "Blackout Curtains",
+      "category": "curtains",
+      "price": 45000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "rug1",
+      "name": "Luxury Living Room Rug",
+      "category": "rugs",
+      "price": 95000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "wd1",
+      "name": "Decorative Wall Panel",
+      "category": "walldecor",
+      "price": 38000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "pop1",
+      "name": "LED POP Ceiling Package",
+      "category": "pop",
+      "price": 250000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "paint1",
+      "name": "Promise Eedee Premium Matt Emulsion",
+      "category": "paints",
+      "price": 32000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "paint2",
+      "name": "Promise Eedee Silk Emulsion",
+      "category": "paints",
+      "price": 38000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "paint3",
+      "name": "Promise Eedee High Gloss Wood & Metal Paint",
+      "category": "paints",
+      "price": 28000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "paint4",
+      "name": "Promise Eedee Exterior Weather-Resistant Paint Shield",
+      "category": "paints",
+      "price": 42000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "paint5",
+      "name": "Promise Eedee Interior Wall Primer",
+      "category": "paints",
+      "price": 24000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "paint6",
+      "name": "Promise Eedee Exterior Heavy Primer",
+      "category": "paints",
+      "price": 35000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "bed1",
+      "name": "Premium Duvet Bedding Set",
+      "category": "bedding",
+      "price": 72000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "kb1",
+      "name": "Modern Bathroom Vanity",
+      "category": "kitchenbath",
+      "price": 195000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "deal1",
+      "name": "Smart Home Lighting Starter Kit",
+      "category": "affiliate",
+      "price": 85000,
+      "stock": 10,
+      "inStock": true,
+      "img": "",
+      "images": []
+    }
+  ],
+  "orders": [],
+  "inStoreOrders": [],
+  "consultations": [
+    {
+      "id": "CNS-332282",
+      "customerName": "Trinity Undeshi",
+      "phone": "",
+      "city": "Calabar",
+      "state": "Cross River",
+      "service": "Interior design inquiry",
+      "notes": "Sample inquiry record",
+      "date": "",
+      "createdAt": "2026-12-05T00:00:00.000Z"
+    }
+  ]
+}
